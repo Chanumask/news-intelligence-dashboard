@@ -1,0 +1,32 @@
+[project]
+name = "weekly-news-crawler"
+version = "0.1.0"
+description = "Multi-source news crawler with weekly dashboard"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "feedparser==6.0.11",
+    "langdetect==1.0.9",
+    "pandas==2.2.3",
+    "python-dateutil==2.9.0.post0",
+    "requests==2.32.3",
+    "streamlit==1.43.2",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.11.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+line-ending = "auto"

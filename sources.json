@@ -1,0 +1,320 @@
+[
+  {
+    "name": "Reuters World",
+    "country": "GB",
+    "feed_url": "https://feeds.reuters.com/reuters/worldNews",
+    "reliability_weight": 0.95
+  },
+  {
+    "name": "Reuters Business",
+    "country": "GB",
+    "feed_url": "https://feeds.reuters.com/reuters/businessNews",
+    "reliability_weight": 0.95
+  },
+  {
+    "name": "Reuters Technology",
+    "country": "GB",
+    "feed_url": "https://feeds.reuters.com/reuters/technologyNews",
+    "reliability_weight": 0.95
+  },
+  {
+    "name": "AP Top News",
+    "country": "US",
+    "feed_url": "https://feeds.apnews.com/apf-topnews",
+    "reliability_weight": 0.9
+  },
+  {
+    "name": "CNN World",
+    "country": "US",
+    "feed_url": "http://rss.cnn.com/rss/edition_world.rss",
+    "reliability_weight": 0.85
+  },
+  {
+    "name": "CNN Business",
+    "country": "US",
+    "feed_url": "http://rss.cnn.com/rss/money_latest.rss",
+    "reliability_weight": 0.85
+  },
+  {
+    "name": "NPR Top",
+    "country": "US",
+    "feed_url": "https://feeds.npr.org/1001/rss.xml",
+    "reliability_weight": 0.85
+  },
+  {
+    "name": "NYT World",
+    "country": "US",
+    "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+    "reliability_weight": 0.9
+  },
+  {
+    "name": "NYT Business",
+    "country": "US",
+    "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+    "reliability_weight": 0.9
+  },
+  {
+    "name": "NYT Technology",
+    "country": "US",
+    "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
+    "reliability_weight": 0.9
+  },
+  {
+    "name": "BBC World",
+    "country": "GB",
+    "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+    "reliability_weight": 0.9
+  },
+  {
+    "name": "BBC Business",
+    "country": "GB",
+    "feed_url": "http://feeds.bbci.co.uk/news/business/rss.xml",
+    "reliability_weight": 0.9
+  },
+  {
+    "name": "BBC Technology",
+    "country": "GB",
+    "feed_url": "http://feeds.bbci.co.uk/news/technology/rss.xml",
+    "reliability_weight": 0.9
+  },
+  {
+    "name": "The Guardian World",
+    "country": "GB",
+    "feed_url": "https://www.theguardian.com/world/rss",
+    "reliability_weight": 0.85
+  },
+  {
+    "name": "Al Jazeera",
+    "country": "QA",
+    "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+    "reliability_weight": 0.85
+  },
+  {
+    "name": "DW Top Stories",
+    "country": "DE",
+    "feed_url": "https://rss.dw.com/rdf/rss-en-all",
+    "reliability_weight": 0.9
+  },
+  {
+    "name": "Tagesschau",
+    "country": "DE",
+    "feed_url": "https://www.tagesschau.de/xml/rss2",
+    "reliability_weight": 0.9
+  },
+  {
+    "name": "Der Spiegel",
+    "country": "DE",
+    "feed_url": "https://www.spiegel.de/schlagzeilen/index.rss",
+    "reliability_weight": 0.85
+  },
+  {
+    "name": "FAZ",
+    "country": "DE",
+    "feed_url": "https://www.faz.net/rss/aktuell/",
+    "reliability_weight": 0.85
+  },
+  {
+    "name": "Sueddeutsche",
+    "country": "DE",
+    "feed_url": "https://rss.sueddeutsche.de/rss/Topthemen",
+    "reliability_weight": 0.85
+  },
+  {
+    "name": "ZEIT ONLINE",
+    "country": "DE",
+    "feed_url": "https://newsfeed.zeit.de/index",
+    "reliability_weight": 0.85
+  },
+  {
+    "name": "Le Monde",
+    "country": "FR",
+    "feed_url": "https://www.lemonde.fr/rss/une.xml",
+    "reliability_weight": 0.9
+  },
+  {
+    "name": "Le Figaro",
+    "country": "FR",
+    "feed_url": "https://www.lefigaro.fr/rss/figaro_actualites.xml",
+    "reliability_weight": 0.85
+  },
+  {
+    "name": "France 24 FR",
+    "country": "FR",
+    "feed_url": "https://www.france24.com/fr/rss",
+    "reliability_weight": 0.85
+  },
+  {
+    "name": "El Pais",
+    "country": "ES",
+    "feed_url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+    "reliability_weight": 0.9
+  },
+  {
+    "name": "El Mundo",
+    "country": "ES",
+    "feed_url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
+    "reliability_weight": 0.85
+  },
+  {
+    "name": "ABC Espana",
+    "country": "ES",
+    "feed_url": "https://www.abc.es/rss/feeds/abcPortada.xml",
+    "reliability_weight": 0.85
+  },
+  {
+    "name": "CBC Top Stories",
+    "country": "CA",
+    "feed_url": "https://www.cbc.ca/webfeed/rss/rss-topstories",
+    "reliability_weight": 0.85
+  },
+  {
+    "name": "CTV Top Stories",
+    "country": "CA",
+    "feed_url": "https://www.ctvnews.ca/rss/ctvnews-ca-top-stories-public-rss-1.822009",
+    "reliability_weight": 0.8
+  },
+  {
+    "name": "ABC Australia",
+    "country": "AU",
+    "feed_url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+    "reliability_weight": 0.85
+  },
+  {
+    "name": "SBS World News",
+    "country": "AU",
+    "feed_url": "https://www.sbs.com.au/news/feed",
+    "reliability_weight": 0.8
+  },
+  {
+    "name": "The Hindu World",
+    "country": "IN",
+    "feed_url": "https://www.thehindu.com/news/international/feeder/default.rss",
+    "reliability_weight": 0.85
+  },
+  {
+    "name": "Times of India World",
+    "country": "IN",
+    "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+    "reliability_weight": 0.8
+  },
+  {
+    "name": "NHK World",
+    "country": "JP",
+    "feed_url": "https://www3.nhk.or.jp/rss/news/cat0.xml",
+    "reliability_weight": 0.85
+  },
+  {
+    "name": "Straits Times World",
+    "country": "SG",
+    "feed_url": "https://www.straitstimes.com/news/world/rss.xml",
+    "reliability_weight": 0.8
+  },
+  {
+    "name": "Arab News",
+    "country": "SA",
+    "feed_url": "https://www.arabnews.com/rss.xml",
+    "reliability_weight": 0.8
+  },
+  {
+    "name": "CNBC Top News",
+    "country": "US",
+    "feed_url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+    "reliability_weight": 0.8
+  },
+  {
+    "name": "USA Today Top Stories",
+    "country": "US",
+    "feed_url": "https://rssfeeds.usatoday.com/usatoday-NewsTopStories",
+    "reliability_weight": 0.8
+  },
+  {
+    "name": "Sky News World",
+    "country": "GB",
+    "feed_url": "https://feeds.skynews.com/feeds/rss/world.xml",
+    "reliability_weight": 0.85
+  },
+  {
+    "name": "Handelsblatt",
+    "country": "DE",
+    "feed_url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
+    "reliability_weight": 0.8
+  },
+  {
+    "name": "RFI Monde",
+    "country": "FR",
+    "feed_url": "https://www.rfi.fr/fr/rss",
+    "reliability_weight": 0.8
+  },
+  {
+    "name": "La Vanguardia",
+    "country": "ES",
+    "feed_url": "https://www.lavanguardia.com/rss/home.xml",
+    "reliability_weight": 0.8
+  },
+  {
+    "name": "Globe and Mail",
+    "country": "CA",
+    "feed_url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/?outputType=xml",
+    "reliability_weight": 0.8
+  },
+  {
+    "name": "Sydney Morning Herald",
+    "country": "AU",
+    "feed_url": "https://www.smh.com.au/rss/feed.xml",
+    "reliability_weight": 0.8
+  },
+  {
+    "name": "Hindustan Times World",
+    "country": "IN",
+    "feed_url": "https://www.hindustantimes.com/feeds/rss/world-news/rssfeed.xml",
+    "reliability_weight": 0.8
+  },
+  {
+    "name": "The Japan Times",
+    "country": "JP",
+    "feed_url": "https://www.japantimes.co.jp/news/feed/",
+    "reliability_weight": 0.8
+  },
+  {
+    "name": "ANSA English",
+    "country": "IT",
+    "feed_url": "https://www.ansa.it/english/news/general_news/general_news_rss.xml",
+    "reliability_weight": 0.8
+  },
+  {
+    "name": "Folha Top Stories",
+    "country": "BR",
+    "feed_url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
+    "reliability_weight": 0.75
+  },
+  {
+    "name": "El Universal Mexico",
+    "country": "MX",
+    "feed_url": "https://www.eluniversal.com.mx/rss.xml",
+    "reliability_weight": 0.75
+  },
+  {
+    "name": "SCMP World",
+    "country": "HK",
+    "feed_url": "https://www.scmp.com/rss/91/feed",
+    "reliability_weight": 0.8
+  },
+  {
+    "name": "News24 Top Stories",
+    "country": "ZA",
+    "feed_url": "https://feeds.news24.com/articles/news24/TopStories/rss",
+    "reliability_weight": 0.75
+  },
+  {
+    "name": "The National UAE",
+    "country": "AE",
+    "feed_url": "https://www.thenationalnews.com/rss",
+    "reliability_weight": 0.8
+  },
+  {
+    "name": "Daily Sabah",
+    "country": "TR",
+    "feed_url": "https://www.dailysabah.com/rss",
+    "reliability_weight": 0.75
+  }
+]
